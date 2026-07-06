@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "prd",
+      "description": "Draft a tight, skimmable Product Requirements Document from a feature idea.",
+      "source": "https://github.com/holt-os/registry#skills/prd",
+      "author": "Holt",
+      "tags": ["product", "writing", "planning"]
+    },
+    {
+      "name": "user-story",
+      "description": "Write user stories with Given/When/Then acceptance criteria and split epics into small vertical slices.",
+      "source": "https://github.com/holt-os/registry#skills/user-story",
+      "author": "Holt",
+      "tags": ["product", "agile", "planning"]
+    },
+    {
+      "name": "rice",
+      "description": "Prioritize a list of items with the RICE framework and return a ranked table.",
+      "source": "https://github.com/holt-os/registry#skills/rice",
+      "author": "Holt",
+      "tags": ["product", "prioritization", "framework"]
+    },
+    {
+      "name": "cold-email",
+      "description": "Write a short, human B2B cold outreach email with a specific opener and one soft ask.",
+      "source": "https://github.com/holt-os/registry#skills/cold-email",
+      "author": "Holt",
+      "tags": ["sales", "writing", "outreach"]
+    },
+    {
+      "name": "landing-page",
+      "description": "Draft concrete, hype-free landing page copy for a product or feature.",
+      "source": "https://github.com/holt-os/registry#skills/landing-page",
+      "author": "Holt",
+      "tags": ["marketing", "writing", "copy"]
+    },
+    {
+      "name": "sql",
+      "description": "Write or explain a SQL query from a plain-language request, with assumptions and performance notes.",
+      "source": "https://github.com/holt-os/registry#skills/sql",
+      "author": "Holt",
+      "tags": ["data", "sql", "engineering"]
+    }
+  ]
+}
