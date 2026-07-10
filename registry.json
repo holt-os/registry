@@ -6,42 +6,180 @@
       "description": "Draft a tight, skimmable Product Requirements Document from a feature idea.",
       "source": "https://github.com/holt-os/registry#skills/prd",
       "author": "Holt",
-      "tags": ["product", "writing", "planning"]
+      "tags": [
+        "product",
+        "writing",
+        "planning"
+      ]
     },
     {
       "name": "user-story",
       "description": "Write user stories with Given/When/Then acceptance criteria and split epics into small vertical slices.",
       "source": "https://github.com/holt-os/registry#skills/user-story",
       "author": "Holt",
-      "tags": ["product", "agile", "planning"]
+      "tags": [
+        "product",
+        "agile",
+        "planning"
+      ]
     },
     {
       "name": "rice",
       "description": "Prioritize a list of items with the RICE framework and return a ranked table.",
       "source": "https://github.com/holt-os/registry#skills/rice",
       "author": "Holt",
-      "tags": ["product", "prioritization", "framework"]
+      "tags": [
+        "product",
+        "prioritization",
+        "framework"
+      ]
     },
     {
       "name": "cold-email",
       "description": "Write a short, human B2B cold outreach email with a specific opener and one soft ask.",
       "source": "https://github.com/holt-os/registry#skills/cold-email",
       "author": "Holt",
-      "tags": ["sales", "writing", "outreach"]
+      "tags": [
+        "sales",
+        "writing",
+        "outreach"
+      ]
     },
     {
       "name": "landing-page",
       "description": "Draft concrete, hype-free landing page copy for a product or feature.",
       "source": "https://github.com/holt-os/registry#skills/landing-page",
       "author": "Holt",
-      "tags": ["marketing", "writing", "copy"]
+      "tags": [
+        "marketing",
+        "writing",
+        "copy"
+      ]
     },
     {
       "name": "sql",
       "description": "Write or explain a SQL query from a plain-language request, with assumptions and performance notes.",
       "source": "https://github.com/holt-os/registry#skills/sql",
       "author": "Holt",
-      "tags": ["data", "sql", "engineering"]
+      "tags": [
+        "data",
+        "sql",
+        "engineering"
+      ]
+    },
+    {
+      "name": "jobs",
+      "description": "The front door to holt-jobsearch. Use when the user says something broad like \"help me with my job\", \"find me a job\", \"I need to apply\"...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/jobs",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "router"
+      ]
+    },
+    {
+      "name": "job-profile",
+      "description": "Build the user's job-search profile from whatever they have — pasted text, a filled template, or a resume file (PDF/DOCX) — then...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/job-profile",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "profile"
+      ]
+    },
+    {
+      "name": "job-fit",
+      "description": "Score a specific job against the user's profile on two axes — skills fit and strategy fit — and give a clear go / maybe / skip verdict...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/job-fit",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "evaluation"
+      ]
+    },
+    {
+      "name": "tailor-resume",
+      "description": "Rewrite the user's resume for one specific role, reordered and reworded to match the posting, and output print-ready HTML they save as a...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/tailor-resume",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "resume",
+        "writing"
+      ]
+    },
+    {
+      "name": "cover-letter",
+      "description": "Write a short, specific, human cover letter for one role — matched to the user's voice if they gave samples, and always run through...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/cover-letter",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "writing"
+      ]
+    },
+    {
+      "name": "interview-prep",
+      "description": "Prep the user for a specific interview. Asks what they want and reads the role type first, then tailors the depth — company research, a...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/interview-prep",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "interview"
+      ]
+    },
+    {
+      "name": "tracker",
+      "description": "Keep the job pipeline in tracker.json and render a viewable HTML board (found / drafted / applied / replied / interviewing / offer /...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/tracker",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "tracking"
+      ]
+    },
+    {
+      "name": "job-search",
+      "description": "Search job portals for roles matching the user's profile, score each with job-fit, and present a ranked shortlist. Connector — uses...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/job-search",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "connector"
+      ]
+    },
+    {
+      "name": "inbox-sync",
+      "description": "Read the user's inbox for responses to job applications, classify each (rejection / interview invite / recruiter / auto-ack /...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/inbox-sync",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "connector",
+        "email"
+      ]
+    },
+    {
+      "name": "follow-up",
+      "description": "Draft the next touch for a job application — a polite nudge when it's gone quiet (D+3 / D+10 / D+21), or a reply to an interview invite...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/follow-up",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "connector",
+        "outreach"
+      ]
+    },
+    {
+      "name": "notify",
+      "description": "Send the user a job-update notification — new matches, a reply, an interview invite, a follow-up due. Terminal and desktop out of the...",
+      "source": "https://github.com/holt-os/holt-jobsearch#skills/notify",
+      "author": "Debashis Nayak",
+      "tags": [
+        "job-search",
+        "connector",
+        "notifications"
+      ]
     }
   ]
 }
